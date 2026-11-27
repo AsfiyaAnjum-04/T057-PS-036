@@ -45,3 +45,8 @@ See `docs/week1-design.md`, `docs/week2-core-flows.md`, `docs/week3-rules-and-te
 
 The sample pack has no expected-output answer key. `docs/test-report.md` lists only checks actually run for this delivery; its results are not a claim of exact agreement with an absent answer key.
 
+## Project Demonstration Video
+
+This video demonstrates the Airline Fare, Seat Inventory and Change/Cancel Engine. It covers the input files, execution of the command-line application, generated output reports, and selected edge-case scenarios.
+
+[Click here to watch the project demonstration](https://drive.google.com/file/d/1K_d4BeH5xxzviJK-8EAXF_ruIkT059zB/view?usp=sharing)
